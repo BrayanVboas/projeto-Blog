@@ -1,2 +1,1 @@
-# estudos
-Repositorio de estudos
+# Projeto Blog
