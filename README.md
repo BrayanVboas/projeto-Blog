@@ -1,5 +1,4 @@
 # Projeto Blog
-# Projeto Blog
 
 Projeto de desenvolvimento de um blog utilizando PHP, com o objetivo de praticar conceitos de programação web e desenvolvimento back-end.
 
